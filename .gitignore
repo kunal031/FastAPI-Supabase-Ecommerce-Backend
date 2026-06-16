@@ -1,0 +1,26 @@
+# Environments
+.env
+.venv/
+
+
+# Python compiled bytecode
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type Checking and Linting
+.mypy_cache/
+.ruff_cache/
+
+# IDEs and Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
